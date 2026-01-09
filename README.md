@@ -4,7 +4,7 @@
  **Analog layout design of a CMOS differential pair** implemented in **Cadence Virtuoso** using the **90nm Generic PDK (GPDK)**.  
 The project focuses on **device matching, layout symmetry, dummy placement, and clean routing**, which are essential for high-performance analog circuits.
 
->  This project implements a **differential pair**, not a complete differential amplifier (no gain stage or loads).
+>  This project implements a **differential pair**, with advanced matching technique like common centroid technique.
 
 ---
 
@@ -15,7 +15,20 @@ The project focuses on **device matching, layout symmetry, dummy placement, and 
 
 ---
 
-##  Key Features Implemented
+## Key Features Implemented
+
+- Designed a **CMOS differential pair** using Cadence Virtuoso with 90nm GPDK.
+- Implemented **common-centroid matching technique** to minimize systematic (gradient) mismatch.
+- Verified centroid correctness by ensuring symmetry in both **X and Y directions**.
+- Added **dummy transistors at the array edges** to reduce STI and edge-related stress effects.
+- Maintained **identical geometry, orientation, and environment** for all matched devices.
+- Created a **PR (Placement & Routing) boundary** to define the layout cell and prevent routing overlap.
+- Performed **symmetric analog routing** with equal path lengths, metal layers, and via counts.
+- Followed **preferred metal routing directions** (M1 vertical, M2 horizontal) for manufacturability.
+- Used proper **contacts (CONT) and vias (VIA1, VIA2, VIA3)** according to the 90nm PDK metal stack.
+- Ensured **shared source diffusion** for improved matching and common-mode behavior.
+- Successfully passed **DRC, LVS, and ERC checks** using Assura.
+
 
 ---
 
